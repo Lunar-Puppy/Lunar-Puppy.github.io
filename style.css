@@ -299,6 +299,7 @@ section{
     overflow-wrap: anywhere;
     display: inline-block;
     padding: 5px 12px;
+    margin-bottom: 8px;
     border: 1px solid rgba(255,255,255,.18);
     border-radius: 999px;
     background: rgba(255,255,255,.06);
