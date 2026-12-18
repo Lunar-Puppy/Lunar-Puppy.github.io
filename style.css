@@ -284,12 +284,12 @@ section{
 }
 /* ----------------------------------------- PROJECT TAGS ----------------------------------------- */
 
-.project-tags,
-.experience-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 12px 0 16px;
+.project-tags span,
+.experience-tags span {
+    display: inline-block;
+    padding: 5px 12px;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 999px;
 }
 
 .project-tags span,
